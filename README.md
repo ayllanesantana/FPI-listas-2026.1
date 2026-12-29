@@ -1,4 +1,4 @@
-# 📁 Relatório FPI 2026.1
+# 📁 Listas de FPI 2026.1
 
 Repositório com as listas de exercícios da disciplina de **Fundamentos de Programação Imperativa (FPI)** do curso de **Engenharia da Computação — CIN/UFPE**, semestre 2026.1.
 
